@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Intento Crimial</string>
+    <string name="crime_title_label">Titulo</string>
+    <string name="crime_details_label">Detalles</string>
+    <string name="crime_solved_label">Solucionado</string>
+    <string name="crime_title_hint">Introduzca un titulo para el crimen</string>
+    <string name="new_crime">Crimen Nuevo</string>
+    <string name="crime_suspect_text">Elegir Sospechoso</string>
+    <string name="crime_report_text">Enviar el Informe del Crimen</string>
+    <string name="crime_report">%1$s! El crimen fue descubiero el %2$s. %3$s, y %4$sl</string>
+    <string name="crime_report_solved">El caso esta resultelto</string>
+    <string name="crime_report_unresolved">El caso no esta resultelto</string>
+    <string name="crime_report_no_suspect">No hay sospechoso</string>
+    <string name="crime_report_suspect">el/la sospechoso/a es %s.</string>
+    <string name="crime_report_subject">IntentoCriminal Informe del Crimen</string>
+    <string name="send_report">Enviar el informe del crimen a traves de</string>
+    <string name="date">date</string>
+</resources>

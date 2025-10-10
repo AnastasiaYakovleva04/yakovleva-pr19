@@ -4,5 +4,15 @@
     <string name="crime_details_label">Details</string>
     <string name="crime_solved_label">Solved</string>
     <string name="crime_title_hint">Enter a title for the crime</string>
-
+    <string name="new_crime">New crime</string>
+    <string name="crime_suspect_text">Choosing suspicious</string>
+    <string name="crime_report_text">Send the crime report</string>
+    <string name="crime_report">%1$s! The crime was I discovered the %2$s. %3$s, and %4$sl</string>
+    <string name="crime_report_solved">The case is resultelto</string>
+    <string name="crime_report_unresolved">The case is not resultelto</string>
+    <string name="crime_report_no_suspect">There is no suspect</string>
+    <string name="crime_report_suspect">the suspect is %s.</string>
+    <string name="crime_report_subject">Criminal Intent crime report</string>
+    <string name="send_report">Send the crime report through</string>
+    <string name="date">date</string>
 </resources>
